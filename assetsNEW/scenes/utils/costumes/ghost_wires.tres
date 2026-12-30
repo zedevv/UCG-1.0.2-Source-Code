@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=4 format=3 uid="uid://yo2lbq8ab8tb"]
+
+[ext_resource type="Texture2D" uid="uid://by4e8g3rsatjr" path="res://assetsNEW/graphics/player/costume_wires_ghost.png" id="1"]
+[ext_resource type="Script" uid="uid://nmd8effyhrm" path="res://assetsNEW/scenes/utils/costume.gd" id="2"]
+[ext_resource type="AudioStream" uid="uid://b2s8lty7dxqf" path="res://assetsNEW/sounds/ghost/evilJumpscare.ogg" id="3"]
+
+[resource]
+script = ExtResource("2")
+name = "UNLOCK_costume_wires_ghost"
+graphic = ExtResource("1")
+material = null
+sound = ExtResource("3")
+custom_scene = null
+ghost_costume = &"ghost_wires"

@@ -1,0 +1,9 @@
+{
+	"id": "fogwaves.testmod",
+	"version": "0.1.0",
+	"name": "Mod Loader Test",
+	"author": "fogwaves",
+	"description": "Tests functionality of the mod loading system.",
+	"mod_script": "res://mods/testmod/testmod.gd",
+	"dependencies": {}
+}

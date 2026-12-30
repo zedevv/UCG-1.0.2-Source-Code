@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="AttractData" load_steps=2 format=3 uid="uid://bana10rk6gtqf"]
+
+[ext_resource type="Script" uid="uid://b7vyaqdu815hj" path="res://assetsNEW/scenes/game/levels/attract_data/attract_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+world_ID = 0
+level_ID = 0
+inputs = []
+demo_time = 690
+credit = "mbx8_rt"
+metadata/_custom_type_script = "uid://b7vyaqdu815hj"

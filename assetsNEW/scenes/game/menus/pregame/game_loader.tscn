@@ -1,0 +1,294 @@
+[gd_scene load_steps=28 format=3 uid="uid://vxqmxmctdicc"]
+
+[ext_resource type="Script" uid="uid://ddmkry5a66ywe" path="res://assetsNEW/scenes/game/menus/pregame/game_loader.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://8pp17kq27kow" path="res://assetsNEW/graphics/menu/loadingsplash.png" id="2"]
+[ext_resource type="FontFile" uid="uid://cep5kfn2ih83v" path="res://assetsNEW/fonts/impact.ttf" id="3"]
+[ext_resource type="Texture2D" uid="uid://cm56tgnrryitb" path="res://assetsNEW/graphics/menu/prism.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://denvhvkuckadw" path="res://assetsNEW/scenes/objects/gimmicks/coaster_3d_bg.tscn" id="5"]
+[ext_resource type="Material" path="res://assetsNEW/graphics/materials/title_dome.material" id="6"]
+[ext_resource type="AudioStream" uid="uid://cucxd1864rrjh" path="res://assetsNEW/music/musStartup.ogg" id="7"]
+[ext_resource type="FontFile" uid="uid://b81yjagt2wxnx" path="res://assetsNEW/fonts/Omnes Pro Bold.otf" id="8"]
+[ext_resource type="FontFile" uid="uid://bb152qtgi78wm" path="res://assetsNEW/fonts/times new roman.ttf" id="9"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="10"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7vkee"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_284mv"]
+atlas = ExtResource("4")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3nutr"]
+atlas = ExtResource("4")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rp3an"]
+atlas = ExtResource("4")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7jcbk"]
+atlas = ExtResource("4")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6aajl"]
+atlas = ExtResource("4")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7wt5"]
+atlas = ExtResource("4")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rsb1o"]
+atlas = ExtResource("4")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7gmu"]
+atlas = ExtResource("4")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqkpj"]
+atlas = ExtResource("4")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6x3ag"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7vkee")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_284mv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3nutr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rp3an")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7jcbk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6aajl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7wt5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rsb1o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r7gmu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nqkpj")
+}],
+"loop": true,
+"name": &"default",
+"speed": 40.0
+}]
+
+[sub_resource type="SphereMesh" id="SphereMesh_eeueq"]
+radius = 10.0
+height = 10.0
+is_hemisphere = true
+
+[sub_resource type="Animation" id="Animation_eeueq"]
+resource_name = "CoverFadeIn"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cover:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_3obp6"]
+resource_name = "CoverFadeOut"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cover:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_dpcoo"]
+resource_name = "DisclaimerFadeIn"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Disclaimer:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_cpor2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cover:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Disclaimer:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_eeueq"]
+_data = {
+&"CoverFadeIn": SubResource("Animation_eeueq"),
+&"CoverFadeOut": SubResource("Animation_3obp6"),
+&"DisclaimerFadeIn": SubResource("Animation_dpcoo"),
+&"RESET": SubResource("Animation_cpor2")
+}
+
+[node name="GameLoader" type="Node2D" node_paths=PackedStringArray("material_spinner")]
+script = ExtResource("1")
+materials_dir = "res://assetsNEW/graphics/materials"
+material_spinner = NodePath("material_sprite")
+
+[node name="Splash" type="Sprite2D" parent="."]
+position = Vector2(512, 256)
+texture = ExtResource("2")
+
+[node name="TestMode" type="RichTextLabel" parent="."]
+visible = false
+offset_left = 310.0
+offset_top = 189.0
+offset_right = 454.0
+offset_bottom = 229.0
+theme_override_colors/default_color = Color(1, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/normal_font = ExtResource("3")
+theme_override_font_sizes/normal_font_size = 22
+bbcode_enabled = true
+text = "[wave]Test Mode!"
+vertical_alignment = 1
+
+[node name="loading_sprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(736, 480)
+sprite_frames = SubResource("SpriteFrames_6x3ag")
+autoplay = "default"
+frame_progress = 0.924856
+
+[node name="material_sprite" type="AnimatedSprite2D" parent="."]
+unique_name_in_owner = true
+clip_children = 1
+position = Vector2(704, 480)
+sprite_frames = SubResource("SpriteFrames_6x3ag")
+autoplay = "default"
+frame_progress = 0.924856
+
+[node name="CoasterBGPreload" type="SubViewportContainer" parent="material_sprite"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -16.0
+offset_top = -16.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch = true
+stretch_shrink = 2
+
+[node name="BackgroundViewport" type="SubViewport" parent="material_sprite/CoasterBGPreload"]
+handle_input_locally = false
+size = Vector2i(16, 16)
+render_target_update_mode = 4
+
+[node name="CoasterBG" parent="material_sprite/CoasterBGPreload/BackgroundViewport" instance=ExtResource("5")]
+
+[node name="Grid" type="MeshInstance3D" parent="material_sprite/CoasterBGPreload/BackgroundViewport"]
+mesh = SubResource("SphereMesh_eeueq")
+skeleton = NodePath("../Camera3D")
+surface_material_override/0 = ExtResource("6")
+
+[node name="startup" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7")
+bus = &"Music"
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, 0, 256, 0, 256, 512, 0, 512)
+
+[node name="Cover" type="Polygon2D" parent="."]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(0, 0, 0, 512, 768, 512, 768, 0)
+
+[node name="Disclaimer" type="Node2D" parent="."]
+modulate = Color(1, 1, 1, 0)
+
+[node name="Disclaimer" type="Label" parent="Disclaimer"]
+offset_left = 256.0
+offset_top = 128.0
+offset_right = 768.0
+offset_bottom = 192.0
+theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 25
+text = "MENU_Disclaimer"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DisclaimerDesc" type="Label" parent="Disclaimer"]
+offset_left = 288.0
+offset_top = 192.0
+offset_right = 736.0
+offset_bottom = 352.0
+theme_override_fonts/font = ExtResource("9")
+text = "MENU_Disclaimer_D"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="DisclaimerPrompt" type="Label" parent="Disclaimer"]
+offset_left = 288.0
+offset_top = 352.0
+offset_right = 736.0
+offset_bottom = 416.0
+theme_override_fonts/font = ExtResource("10")
+text = "MENU_DisclaimerPrompt"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_eeueq")
+}
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

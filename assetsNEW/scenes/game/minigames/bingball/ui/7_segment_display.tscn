@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://bnpwa43lfqx8q"]
+
+[ext_resource type="Script" uid="uid://fuy0kscjde2x" path="res://assetsNEW/scenes/game/minigames/bingball/ui/7_segment_display.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cptrslt3oitkq" path="res://assetsNEW/scenes/game/minigames/bingball/ui/7_segment_digit.tscn" id="2"]
+
+[node name="SevenSegmentDisplay" type="Node2D"]
+script = ExtResource("1")
+digit_scene = ExtResource("2")

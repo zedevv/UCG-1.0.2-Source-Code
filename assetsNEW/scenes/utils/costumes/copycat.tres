@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=3 format=3 uid="uid://cmx6gfa0n5wtf"]
+
+[ext_resource type="Script" uid="uid://nmd8effyhrm" path="res://assetsNEW/scenes/utils/costume.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://ct2h46uxbwaor" path="res://assetsNEW/sounds/ghost/cannyJumpscare.ogg" id="2"]
+
+[resource]
+script = ExtResource("1")
+name = "Copy Cat"
+graphic = null
+material = null
+sound = ExtResource("2")
+custom_scene = null
+ghost_costume = &"uncanny"
+metadata/_custom_type_script = "uid://nmd8effyhrm"

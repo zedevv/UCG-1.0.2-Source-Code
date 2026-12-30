@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=10 format=3 uid="uid://btre45ddfn6vp"]
+
+[ext_resource type="Texture2D" uid="uid://d2phrttx417ma" path="res://assetsNEW/graphics/player/costume_arle_ghost.png" id="1"]
+[ext_resource type="Script" uid="uid://nmd8effyhrm" path="res://assetsNEW/scenes/utils/costume.gd" id="2"]
+[ext_resource type="AudioStream" uid="uid://diply43ni8a5q" path="res://assetsNEW/sounds/ghost/arleJumpscare1.ogg" id="3"]
+[ext_resource type="AudioStream" uid="uid://cpmerubtr7k5w" path="res://assetsNEW/sounds/ghost/arleJumpscare2.ogg" id="4"]
+[ext_resource type="AudioStream" uid="uid://bgys7ye5m3gqc" path="res://assetsNEW/sounds/ghost/arleJumpscare3.ogg" id="5"]
+[ext_resource type="AudioStream" uid="uid://byif64flpi1vo" path="res://assetsNEW/sounds/ghost/arleJumpscare4.ogg" id="6"]
+[ext_resource type="AudioStream" uid="uid://djejsytne8he8" path="res://assetsNEW/sounds/ghost/arleJumpscare5.ogg" id="7"]
+[ext_resource type="AudioStream" uid="uid://det4r1cgkoi1b" path="res://assetsNEW/sounds/ghost/arleJumpscare6.ogg" id="8"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_y83mm"]
+streams_count = 6
+stream_0/stream = ExtResource("3")
+stream_1/stream = ExtResource("4")
+stream_2/stream = ExtResource("5")
+stream_3/stream = ExtResource("6")
+stream_4/stream = ExtResource("7")
+stream_5/stream = ExtResource("8")
+
+[resource]
+script = ExtResource("2")
+name = "Uncanny Arleling"
+graphic = ExtResource("1")
+material = null
+sound = SubResource("AudioStreamRandomizer_y83mm")
+custom_scene = null
+ghost_costume = &"uncanny"

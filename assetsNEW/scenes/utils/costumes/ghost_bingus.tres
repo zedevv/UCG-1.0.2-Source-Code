@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=4 format=3 uid="uid://cbddgsssb1vt5"]
+
+[ext_resource type="Texture2D" uid="uid://cuiv8tfiw8ma8" path="res://assetsNEW/graphics/player/costume_bingus_ghost.png" id="1"]
+[ext_resource type="Script" uid="uid://nmd8effyhrm" path="res://assetsNEW/scenes/utils/costume.gd" id="2"]
+[ext_resource type="AudioStream" uid="uid://b4g6pivv0jjry" path="res://assetsNEW/sounds/ghost/alienJumpscare.ogg" id="3"]
+
+[resource]
+script = ExtResource("2")
+name = "UNLOCK_costume_bingus_ghost"
+graphic = ExtResource("1")
+material = null
+sound = ExtResource("3")
+custom_scene = null
+ghost_costume = &"uncanny"
